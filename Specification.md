@@ -1,6 +1,6 @@
 # Memory
 Mab have memory which is divided by 64-bit ceils.<br/>
-In multithread mode memory also will divided by blocks, each 4096-bytes of size.<br/>
+In multithread mode memory also will be divided by blocks, each 4096-bytes of size.<br/>
 Every block have an owner, which mutex must be specified in `mtab`.
  
 # Registers
