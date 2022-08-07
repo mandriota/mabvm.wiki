@@ -1,3 +1,7 @@
+# Memory
+Mab have memory which is divided by 64-bit ceils.<br/>
+Also, in multithread mode they have block divisions: every block have an owner, which is specified in `mtab`.
+
 # Registers
 Mab have 3 registers which cannot be used from code:
 - `codP` which points to current instruction
