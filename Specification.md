@@ -16,7 +16,7 @@ For each register exist same instructions, which by the standard model increment
 The model also can be changed by adding these flags to instruction:
 - `IF` which negates `k`: `k=k*-1`.
 - `EF` which extends `k` with a current value of ceil pointed by `srcP` and decrements `srcP` by `1`.
-- `MF` which interrupts execution until mutex will unlocked. This can be used for work with I/O or with other threads.
+- `MF` which interrupts execution until mutex will be unlocked. This can be used for work with I/O or with other threads.
 - `LF` which executes instruction only if `srcP < dstP`.
 - `EF` which executes instruction only if `srcP = dstP`.
 - `GF` which executes instruction only if `srcP > dstP`.
