@@ -3,7 +3,7 @@ Mab have 3 registers which cannot be used from code:
 - `codP` which points to current instruction
 - `srcP` which points to current source ceil of instruction.
 - `dstP` which points to current destination ceil of instruction.
-- pseudo register `valP` which links current value of ceil pointed by srcP to ceil pointed by dstP.
+- Pseudo register `valP` which links current value of ceil pointed by srcP to ceil pointed by dstP.
 
 # Instruction Set
 Mab uses byte-code, so every single instruction is represented by a single byte in memory.<br/>
