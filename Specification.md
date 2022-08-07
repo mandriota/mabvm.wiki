@@ -1,7 +1,8 @@
 # Memory
 Mab have memory which is divided by 64-bit ceils.<br/>
-Also, in multithread mode they have block division: every block have an owner, which is specified in `mtab`.
-
+In multithread mode memory also will divided by blocks, each 4096-bytes of size.<br/>
+Every block have an owner, which mutex must be specified in `mtab`.
+ 
 # Registers
 Mab have 3 registers which cannot be used from code:
 - `codP` which points to current instruction
@@ -13,7 +14,7 @@ Mab have 3 registers which cannot be used from code:
 Mab uses byte-code, so every single instruction is represented by a single byte in memory.<br/>
 For each register exist same instructions, which by the standard model increment register by `k=1`.<br/>
 The model also can be changed by adding these flags to instruction:
-- `IF` which negate `k`: `k=k*-1`.
+- `IF` which negates `k`: `k=k*-1`.
 - `EF` which extends `k` with a current value of ceil pointed by `srcP` and decrements `srcP` by `1`.
 - `MF` which interrupts execution until mutex will unlocked. This can be used for work with I/O or with other threads.
 - `LF` which executes instruction only if `srcP < dstP`.
