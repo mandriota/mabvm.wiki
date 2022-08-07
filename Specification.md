@@ -4,7 +4,7 @@ In multithread mode memory also will divided by blocks, each 4096-bytes of size.
 Every block have an owner, which mutex must be specified in `mtab`.
  
 # Registers
-Mab have 3 registers which cannot be used from code:
+Mab have 4 registers which cannot be used from code:
 - `codP` which points to current instruction
 - `srcP` which points to current source ceil of instruction.
 - `dstP` which points to current destination ceil of instruction.
