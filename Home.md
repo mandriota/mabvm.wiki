@@ -7,7 +7,7 @@
  / /   /  . \  \/   /  . \  \.\    \____|.|     |.|      |____________/_/     |
 |.|____|  |.|_______| |.|______|________________|.|__________________________/
 ```
-Mab Virtual Machine - esoteric language stack virtual machine.
+MabVM - Esoteric Language Stack Virtual Machine named after Mab - Queen of The Faires.
 
 # See also
 [Specification](Specification)
