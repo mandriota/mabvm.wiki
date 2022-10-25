@@ -1,10 +1,9 @@
 # Memory
-Mab have memory which is divided by 64-bit ceils.<br/>
-In multithread mode memory also will be divided by blocks, each 4096-bytes of size.<br/>
-Every block have an owner, which mutex must be specified in `mtab`.
+MabVM has linear array divided by 8*4KiB blocks and 8-byte ceils where each block has own mutex.<br/>
+When some subject write to not self memory, there mutex must be locked by it.
  
 # Registers
-Mab have 4 registers which cannot be used from code:
+MabVM has registers which cannot be used from code:
 - `codP` which points to current instruction
 - `srcP` which points to current source ceil of instruction.
 - `dstP` which points to current destination ceil of instruction.
